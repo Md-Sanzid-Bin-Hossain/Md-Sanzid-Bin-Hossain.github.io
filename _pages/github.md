@@ -3,8 +3,6 @@ layout: archive
 title: "GitHub Repo"
 permalink: /github/
 author_profile: true
-redirect_from:
-  - /resume
 ---
 
 ## GitHub Repositories
